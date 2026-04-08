@@ -1,0 +1,14 @@
+﻿{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "isolatedModules": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "skipLibCheck": true,
+    "strict": false,
+    "sourceMap": true,
+    "types": [
+        "vitest/globals"
+    ]
+  }
+}
