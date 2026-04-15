@@ -1,12 +1,11 @@
 //#region with-constructor.ts
-let _Symbol$customSymbol;
-Symbol.customSymbol ??= Symbol.for("customSymbol");
+let _Symbol$toPrimitive;
 var SampleClass = class {
 	static {
-		this[_Symbol$customSymbol] = {};
+		this[_Symbol$toPrimitive] = "test";
 	}
 	constructor() {}
 };
-console.log("SampleClass[Symbol.customSymbol]:", SampleClass[Symbol.customSymbol]);
+console.log("SampleClass[Symbol.toPrimitive]:", SampleClass[Symbol.toPrimitive]);
 //#endregion
 export { SampleClass };
