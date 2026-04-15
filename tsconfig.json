@@ -6,9 +6,6 @@
     "moduleResolution": "Bundler",
     "skipLibCheck": true,
     "strict": false,
-    "sourceMap": true,
-    "types": [
-        "vitest/globals"
-    ]
+    "sourceMap": true
   }
 }

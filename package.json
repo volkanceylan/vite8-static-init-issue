@@ -2,24 +2,14 @@
   "name": "vite8-static-init-issue",
   "version": "1.0.0",
   "devDependencies": {
-    "vite": "8.0.7",
-    "vitest": "4.1.3",
-    "@vitest/ui": "^4.1.3"
+    "rolldown": "1.0.0-rc.15"
   },  
   "description": "",
-  "homepage": "https://github.com/volkanceylan/vite8-static-init-issue#readme",
-  "bugs": {
-    "url": "https://github.com/volkanceylan/vite8-static-init-issue/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/volkanceylan/vite8-static-init-issue.git"
-  },
-  "license": "ISC",
+  "license": "MIT",
   "author": "",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "rolldown with-constructor.ts -d dist && rolldown without-constructor.ts -d dist"
   }
 }
